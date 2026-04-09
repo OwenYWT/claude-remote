@@ -2,3 +2,14 @@
 *.log
 *.apk
 **/.claude/
+release/
+bridge-server/node_modules/
+bridge-server/dist/
+android-app/.gradle/
+android-app/build/
+android-app/app/build/
+android-app/local.properties
+*.env
+*.env.*
+google-services.json
+**/bridge-state.json
